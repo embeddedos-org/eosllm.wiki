@@ -2,7 +2,7 @@
 
 ## What is `eosllm`?
 
-eosllm â€” On-Device LLM Inference Engine
+eosllm — On-Device LLM Inference Engine
 
 ## Which branch does this wiki describe?
 

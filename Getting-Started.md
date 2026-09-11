@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-eosllm â€” On-Device LLM Inference Engine
+eosllm — On-Device LLM Inference Engine
 
 ## First steps
 

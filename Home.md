@@ -1,6 +1,6 @@
 # eosllm
 
-eosllm â€” On-Device LLM Inference Engine
+eosllm — On-Device LLM Inference Engine
 
 This wiki is a maintained navigation layer for [embeddedos-org/eosllm](https://github.com/embeddedos-org/eosllm). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 
